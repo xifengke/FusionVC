@@ -1,6 +1,6 @@
 # 作者与引用说明
 
-作者署名：[xifengke](https://github.com/xifengke)。署名使用用户提供并确认归属的既有GitHub账号，不推断真实姓名或机构。
+作者署名：[xifengke](https://github.com/xifengke)。
 
 项目名称：**FusionVC: a personal learning project on representation fusion, MMD and distillation for single-cell perturbation prediction**。
 项目配置当前版本为0.1.0，实验记录日期为2026年。该项目是软件与实验记录，不是已发表论文。

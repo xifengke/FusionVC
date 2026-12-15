@@ -70,4 +70,4 @@ E 盘足以先下载全部必要资产并准备环境；按 80–90 GB 总预算
 
 不需要取得：官方桶约 **5.810 TB 的 FASTQ 原始测序文件**，scGPT/Geneformer 的千万级预训练语料，Geneformer V2 其他大权重，以及无关的器官模型。原始 FASTQ 大小来自本次桶清单汇总。
 
-下载前用户要求先统计；随后已授权下载前期资源并完成。实际范围及校验结果以 [download-summary.md](download-summary.md) 为准，不递归下载整个数据桶或完整模型仓库。
+前期资源下载已完成。实际范围及校验结果以 [download-summary.md](download-summary.md) 为准，不递归下载整个数据桶或完整模型仓库。

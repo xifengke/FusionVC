@@ -1,6 +1,6 @@
 {
   "format": "fusionvc-public-source-v1",
-  "created_at_utc": "2026-10-15T14:22:23.179478+00:00",
+  "created_at_utc": "2026-12-15T08:59:34.919692+00:00",
   "author_handle": "xifengke",
   "license_status": "MIT for project-owned code; third-party resources retain their own terms",
   "files": [
@@ -16,8 +16,8 @@
     },
     {
       "path": "CITATION.md",
-      "bytes": 993,
-      "sha256": "1c51509e25e23c570138665ddb9577fb8f6064f330fcc9e974358176b303866d"
+      "bytes": 897,
+      "sha256": "368f5765e60b55a4d7d6ecb854b20c6765bd4a32ca75ae9ec139be49cfb59c7b"
     },
     {
       "path": "configs/experiments/01_mlp.yaml",
@@ -166,8 +166,8 @@
     },
     {
       "path": "docs/distillation-protocol.md",
-      "bytes": 7018,
-      "sha256": "36861877fe3f207b0b101cfec13a4ab97e2a26239aa42235a4174f3b7a0c66c8"
+      "bytes": 6967,
+      "sha256": "7888fd2f69792cbec4c69c1fdbeb5fb8f1c7768b178cc006a2c70dcc93f6bc56"
     },
     {
       "path": "docs/download-metadata.json",
@@ -176,8 +176,8 @@
     },
     {
       "path": "docs/download-plan.md",
-      "bytes": 7104,
-      "sha256": "aa8717bf10b701ae48093c7032f840effbceca8c2cfe0d971ba521eab4af7afe"
+      "bytes": 7056,
+      "sha256": "d14dfa0bdce90bcc13d6e7eb85f33e0eebd170cdfed8f91a8c7ca592fdd9ff25"
     },
     {
       "path": "docs/download-status.json",
@@ -186,8 +186,8 @@
     },
     {
       "path": "docs/download-summary.md",
-      "bytes": 4638,
-      "sha256": "b8678ac6db51eb50aec11093020e4becc2fa8c554d197400b7e127f03f9f0e0a"
+      "bytes": 4622,
+      "sha256": "fb18bc3825b19e378b5362581e70bbb22c11d64fee4cb9146d9d3b519c1ac4fc"
     },
     {
       "path": "docs/download-tools.lock.txt",
@@ -206,13 +206,13 @@
     },
     {
       "path": "docs/feasibility.md",
-      "bytes": 18586,
-      "sha256": "046bd6115ff5c2d3db3eaeea7256a7fe1e30504f779e6c8f01892029a78f29e6"
+      "bytes": 18208,
+      "sha256": "95cfeb8a7e423bc4101e5b04ae6718d37a3b038039b609135410f69aa919d63b"
     },
     {
       "path": "docs/final-evaluation-protocol.md",
-      "bytes": 4554,
-      "sha256": "d0e868edecc13dda4ec42e614148e1627e391f8208226879dfcdaf22d16af6ad"
+      "bytes": 4449,
+      "sha256": "ea766ecf12c4576e7ae9767a7601183d23c8b2ef4c5ee6ee95fcc8b1a1ef7df6"
     },
     {
       "path": "docs/final-model-selection.json",
@@ -236,8 +236,8 @@
     },
     {
       "path": "docs/fusion-mmd-protocol.md",
-      "bytes": 4363,
-      "sha256": "b035259baebe47fadad43677d9d058c7013a37dd2d9c0b0b8272f8c0b6f4100b"
+      "bytes": 4344,
+      "sha256": "46f1d789ac6fa07a7e22117f045fea8fd41ac5dd22e187a280a6b9a41dfa1259"
     },
     {
       "path": "docs/fusion-mmd-run-state.json",
@@ -246,8 +246,8 @@
     },
     {
       "path": "docs/fusion-protocol.md",
-      "bytes": 6217,
-      "sha256": "4b47f4f4a506a8e47a3d7ae29ac41e8597260298247eae4ba7232c9c24d0c51e"
+      "bytes": 6196,
+      "sha256": "9581cf3da649eac030da5988f5210f9c12dd7cc8e3e6ea9082cf2312a473127d"
     },
     {
       "path": "docs/fusion-run-state.json",
@@ -311,8 +311,8 @@
     },
     {
       "path": "docs/publication.md",
-      "bytes": 4112,
-      "sha256": "fba2dcb28e8bb9996af89c97be114959e3550a0c30408eaf8a3d536718692c5a"
+      "bytes": 1387,
+      "sha256": "cca0210b33d0f83bf241d68f1559ace1eab173c00ea60f9590d9964827927d7b"
     },
     {
       "path": "docs/README.md",
@@ -376,8 +376,8 @@
     },
     {
       "path": "README.en.md",
-      "bytes": 6534,
-      "sha256": "99e833b1fa5edbc5b6bf4133cd03a9e311dbc7806b53762a599ac24bb9b776a8"
+      "bytes": 6397,
+      "sha256": "55ebf11df4fa59106a386eda41baddd0b8a5836d919a67c8560a7611d720815d"
     },
     {
       "path": "README.md",
@@ -4711,7 +4711,7 @@
     }
   ],
   "file_count_excluding_manifest": 941,
-  "total_bytes_excluding_manifest": 19904826,
+  "total_bytes_excluding_manifest": 19901230,
   "omitted": [
     "raw data",
     "pretrained weights",
@@ -4726,5 +4726,5 @@
   ],
   "data_models_references_policy": "README.md only in each of these three directories",
   "historical_record_policy": "original scientific result bytes and source receipts retained; documentation added or clarified separately",
-  "scope": "source publication preparation, not a remote upload or a fresh installation/full-training reproduction"
+  "scope": "Git source snapshot excluding this manifest. SHA-256 uses the committed bytes before checkout line-ending conversion."
 }

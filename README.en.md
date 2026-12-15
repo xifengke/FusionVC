@@ -83,4 +83,4 @@ Exact same-environment reruns do not guarantee cross-hardware bitwise identity. 
 [Documentation](docs/README.md) · [Scope](docs/project-scope.md) · [MMD results](results/fusion-mmd/README.md) · [Distillation and costs](results/distillation/README.md) · [Third-party sources](THIRD_PARTY.md) · [Citation](CITATION.md) · [Publication notes](docs/publication.md)
 
 Project-owned code is licensed under the [MIT License](LICENSE), copyright (c) 2026 xifengke.
-Third-party data, weights and software retain their own terms. AI tools assisted code, documentation and experiment execution; the author remains responsible for reviewing the release and its claims.
+Third-party data, weights and software retain their own terms.

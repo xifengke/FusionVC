@@ -8,7 +8,7 @@
 当前实际结果见 [基线成绩](../results/baselines/README.md)，方法见
 [baseline-protocol.md](baseline-protocol.md)。文中的“尚未训练”等表述描述评估当时状态。
 
-评估日期：2026-10-03。目标：丰富简历，准备 AIVC 相关企业面试。硬件：RTX 4060，8GB 显存。
+评估日期：2026-10-03。硬件：RTX 4060，8GB 显存。
 
 ## 判断与项目定位
 
@@ -24,7 +24,7 @@
 
 ### 1. Virtual Cell Challenge
 
-Roohani et al., *Virtual Cell Challenge: Toward a Turing test for the virtual cell*, Cell 188, 3370–3374 (2025), DOI: [10.1016/j.cell.2025.06.008](https://doi.org/10.1016/j.cell.2025.06.008)。已读取用户提供的五页 PDF，并检查正文与 Figure 1。
+Roohani et al., *Virtual Cell Challenge: Toward a Turing test for the virtual cell*, Cell 188, 3370–3374 (2025), DOI: [10.1016/j.cell.2025.06.008](https://doi.org/10.1016/j.cell.2025.06.008)。评估参考论文正文与 Figure 1。
 
 这篇是比赛框架 Commentary，并非提供全部训练代码的模型论文。它定义了给定未扰动状态预测扰动响应的任务；H1 hESC 数据涉及约 30 万细胞、300 个单基因 CRISPRi 靶点，训练/验证/测试分别为 150/50/100 个靶点。评价包含 DES、PDS、MAE。
 
@@ -177,5 +177,3 @@ L_{student}=L_{task}+\lambda_{KD}L(\hat\Delta_S,\hat\Delta_T).
 若预训练表示无收益，先检查预处理、靶点条件、覆盖率和训练目标；确认实现正确后接受负结果。若复杂融合无收益，仍可完成八组比较，但无需持续堆叠更大网络。此时项目的价值可以是可靠的失败分析与资源受限工程验证。
 
 建议 GitHub 保存统一配置、数据下载步骤和校验、模型/checkpoint 版本、基因映射、split 文件、训练与推理命令、官方 evaluator 配置、三种子成绩和按扰动分析。大矩阵和权重使用适当的数据/模型托管方式，GitHub 中记录版本及取得方式。
-
-简历成果优先呈现未见靶点评估、双模型表示对齐、资源受限训练与蒸馏成本对照。只有实际测得后，才写具体提升百分比、加速倍数或显存下降。该项目目前有很好的工程展示潜力，但尚无训练成绩或成功压缩的证据。

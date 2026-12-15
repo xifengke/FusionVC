@@ -13,7 +13,6 @@
 
 ## 冻结后才访问测试表达
 
-用户在2026-10-15授权：融合MMD完成且核验无误后继续完成知识蒸馏和整个项目。
 当前阶段先固定本文件的选择规则。实际下载和读取test表达前必须生成
 `docs/final-model-selection.json`，记录全部候选验证成绩、选择规则、选定run、
 checkpoint及成绩文件SHA256，并标记`frozen=true`、`test_used=false`。

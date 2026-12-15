@@ -3,7 +3,7 @@
 ## Material Passport
 
 - Origin Skill: academic-research-suite / experiment-agent
-- Origin Mode: run（用户授权实现并执行三种融合）
+- Origin Mode: run（三种融合实验）
 - Origin Date: 2026-10-15
 - Verification Status: VERIFIED（产物、原生token身份/计数、当前环境逐tensor复现通过；不代表测试集或生物结论已验证）
 - Version Label: fusion-v1

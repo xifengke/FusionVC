@@ -8,7 +8,7 @@
 - Verification Status: UNVERIFIED（协议固定时尚未运行；最终核验状态见结果报告）
 - Version Label: distillation-v1
 
-用户已授权完成知识蒸馏与整个项目。以下规则在本轮融合 MMD 的完整成绩汇总前固定，
+以下规则在本轮融合 MMD 的完整成绩汇总前固定，
 实现不修改旧训练器、模型或历史产物。实际 Teacher 只能在七架构三损失 63 次正式验证
 和 fusion-mmd 的产物/六组复现/测试记录全部通过后选择。
 

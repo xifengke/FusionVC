@@ -26,7 +26,7 @@ GB 为十进制；GiB 为二进制，Windows 容量显示通常采用后者。�
 
 源码包括 scGPT 当前版本及 2024 年快照、Geneformer tokenizer/embedding 等必要文件、cell-eval 当前版本及 2025 比赛结束前快照。版本、原始网址和 SHA256 记录在 [source-provenance.json](source-provenance.json) 与 [download-status.json](download-status.json)。Geneformer V1 权重固定于官方修订 `1f7fbae4e469a5f4f1af8c111a529cfe1b3829f5`。
 
-论文资料实际情况：比赛 PDF 已从用户提供的文件复制；scGPT 作者预印本 PDF 已下载。Geneformer 公开 PDF 端点未能成功取得，保留了官方论文及作者稿网页链接，见 [references/README.md](../references/README.md)。因此目前不包含三篇完整 PDF。
+论文资料实际情况：比赛论文使用本地 PDF；scGPT 作者预印本 PDF 已下载。Geneformer 公开 PDF 端点未能成功取得，保留了官方论文及作者稿网页链接，见 [references/README.md](../references/README.md)。因此目前不包含三篇完整 PDF。
 
 ## 校验结果
 
